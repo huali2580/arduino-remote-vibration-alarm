@@ -1,0 +1,17 @@
+# Arduino IDE 編譯產物
+*.hex
+*.elf
+build/
+
+# 影片（改放 YouTube / GitHub Release）
+*.mp4
+*.mov
+
+# 系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 編輯器
+.vscode/
+*.swp
